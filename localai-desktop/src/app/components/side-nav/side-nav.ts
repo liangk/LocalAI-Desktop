@@ -1,9 +1,11 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { RouterLink } from '@angular/router';
+import { MaterialModule } from '../../material.module';
 
 @Component({
   selector: 'side-nav',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [RouterLink, MaterialModule],
   styleUrl: './side-nav.scss',
   templateUrl: './side-nav.html'
 })
